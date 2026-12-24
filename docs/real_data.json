@@ -1,0 +1,464 @@
+{
+  "meta": {
+    "date": "2026-12-24",
+    "machine": "Darwin arm64",
+    "python": "3.12.16"
+  },
+  "cookie_cats": {
+    "players": 90189,
+    "result": {
+      "input": {
+        "source": "cookie_cats/events.csv (converted from cookie_cats.csv)",
+        "kind": "csv",
+        "rows": 233318,
+        "bad_rows": 0,
+        "bad_examples": [],
+        "window_start": "2017-01-01 00:00:00",
+        "window_end": "2017-01-01 00:00:01",
+        "days": null,
+        "control": "gate_30",
+        "treatment": "gate_40",
+        "users_control": 44700,
+        "users_treatment": 45489,
+        "users_in_both": 0
+      },
+      "settings": {
+        "alpha": 0.05,
+        "power": 0.8,
+        "mde_relative": 0.05,
+        "planned_split": [
+          1.0,
+          1.0
+        ],
+        "winsorize": 99.0,
+        "cuped": false,
+        "bootstrap": 2000,
+        "seed": 1
+      },
+      "srm": {
+        "observed": [
+          44700,
+          45489
+        ],
+        "expected": [
+          45094.5,
+          45094.5
+        ],
+        "ratios": [
+          0.5,
+          0.5
+        ],
+        "chi2": 6.9024049496058275,
+        "df": 1,
+        "p_value": 0.008607987810836238,
+        "threshold": 0.0005,
+        "status": "watch"
+      },
+      "metrics": [
+        {
+          "key": "conversion:retained_d7",
+          "label": "Conversion to 'retained_d7'",
+          "kind": "conversion",
+          "role": "primary",
+          "bad_direction": null,
+          "bootstrap": null,
+          "winsor": null,
+          "cuped": null,
+          "warnings": [],
+          "result": {
+            "method": "two-proportion z-test",
+            "n_a": 44700,
+            "n_b": 45489,
+            "mean_a": 0.19020134228187918,
+            "mean_b": 0.18200004396667327,
+            "diff": -0.008201298315205913,
+            "ci_low": -0.013281552418885546,
+            "ci_high": -0.00312104421152628,
+            "lift": -0.043119034896460184,
+            "lift_ci_low": -0.06924457700961774,
+            "lift_ci_high": -0.016993492783302627,
+            "statistic": -3.164358912748191,
+            "p_value": 0.0015542499756143282,
+            "df": null,
+            "se": 0.0025920140082940444
+          },
+          "final": {
+            "method": "two-proportion z-test",
+            "n_a": 44700,
+            "n_b": 45489,
+            "mean_a": 0.19020134228187918,
+            "mean_b": 0.18200004396667327,
+            "diff": -0.008201298315205913,
+            "ci_low": -0.013281552418885546,
+            "ci_high": -0.00312104421152628,
+            "lift": -0.043119034896460184,
+            "lift_ci_low": -0.06924457700961774,
+            "lift_ci_high": -0.016993492783302627,
+            "statistic": -3.164358912748191,
+            "p_value": 0.0015542499756143282,
+            "df": null,
+            "se": 0.0025920140082940444
+          },
+          "sd": 0.38914167915258685
+        },
+        {
+          "key": "conversion:retained_d1",
+          "label": "Conversion to 'retained_d1'",
+          "kind": "conversion",
+          "role": "secondary",
+          "bad_direction": null,
+          "bootstrap": null,
+          "winsor": null,
+          "cuped": null,
+          "warnings": [],
+          "result": {
+            "method": "two-proportion z-test",
+            "n_a": 44700,
+            "n_b": 45489,
+            "mean_a": 0.4481879194630872,
+            "mean_b": 0.44228274967574577,
+            "diff": -0.005905169787341458,
+            "ci_low": -0.012392439449445219,
+            "ci_high": 0.0005820998747623025,
+            "lift": -0.01317565585974656,
+            "lift_ci_low": -0.027554099001744423,
+            "lift_ci_high": 0.0012027872822513008,
+            "statistic": -1.7840862247974725,
+            "p_value": 0.07440965529691916,
+            "df": null,
+            "se": 0.003309892280304391
+          },
+          "final": {
+            "method": "two-proportion z-test",
+            "n_a": 44700,
+            "n_b": 45489,
+            "mean_a": 0.4481879194630872,
+            "mean_b": 0.44228274967574577,
+            "diff": -0.005905169787341458,
+            "ci_low": -0.012392439449445219,
+            "ci_high": 0.0005820998747623025,
+            "lift": -0.01317565585974656,
+            "lift_ci_low": -0.027554099001744423,
+            "lift_ci_high": 0.0012027872822513008,
+            "statistic": -1.7840862247974725,
+            "p_value": 0.07440965529691916,
+            "df": null,
+            "se": 0.003309892280304391
+          },
+          "sd": 0.49698567562966955,
+          "p_adjusted": {
+            "benjamini_hochberg": 0.14881931059383832,
+            "bonferroni": 0.14881931059383832,
+            "family_size": 2
+          }
+        },
+        {
+          "key": "revenue:rounds",
+          "label": "Value per user from 'rounds'",
+          "kind": "revenue",
+          "role": "secondary",
+          "bad_direction": null,
+          "bootstrap": {
+            "method": "percentile bootstrap (2000 resamples)",
+            "n_a": 44700,
+            "n_b": 45489,
+            "mean_a": 49.13583892617449,
+            "mean_b": 48.853920728088106,
+            "diff": -0.2819181980863874,
+            "ci_low": -1.363486423076539,
+            "ci_high": 0.7524466866464228,
+            "lift": -0.005737526910041479,
+            "lift_ci_low": -0.027457754314345852,
+            "lift_ci_high": 0.015422608879725694,
+            "statistic": null,
+            "p_value": 0.607696151924038,
+            "df": null,
+            "se": null
+          },
+          "winsor": {
+            "percentile": 99.0,
+            "cap": 493.0,
+            "capped_control": 446,
+            "capped_treatment": 452,
+            "raw": {
+              "method": "Welch's t-test",
+              "n_a": 44700,
+              "n_b": 45489,
+              "mean_a": 52.45626398210291,
+              "mean_b": 51.29877552814966,
+              "diff": -1.157488453953249,
+              "ci_low": -3.7197051164946537,
+              "ci_high": 1.4047282085881556,
+              "lift": -0.022065781397397344,
+              "lift_ci_low": -0.06998117972361145,
+              "lift_ci_high": 0.025849616928816772,
+              "statistic": -0.8854374331270672,
+              "p_value": 0.3759243840932621,
+              "df": 58595.481422574,
+              "se": 1.307250417305477
+            }
+          },
+          "cuped": null,
+          "warnings": [],
+          "result": {
+            "method": "Welch's t-test",
+            "n_a": 44700,
+            "n_b": 45489,
+            "mean_a": 49.13583892617449,
+            "mean_b": 48.853920728088106,
+            "diff": -0.2819181980863874,
+            "ci_low": -1.3811499138563395,
+            "ci_high": 0.8173135176835646,
+            "lift": -0.005737526910041479,
+            "lift_ci_low": -0.028043463512210702,
+            "lift_ci_high": 0.016568409692127743,
+            "statistic": -0.5026755748848276,
+            "p_value": 0.615193613123773,
+            "df": 90136.31180744017,
+            "se": 0.5608352825795846
+          },
+          "final": {
+            "method": "Welch's t-test",
+            "n_a": 44700,
+            "n_b": 45489,
+            "mean_a": 49.13583892617449,
+            "mean_b": 48.853920728088106,
+            "diff": -0.2819181980863874,
+            "ci_low": -1.3811499138563395,
+            "ci_high": 0.8173135176835646,
+            "lift": -0.005737526910041479,
+            "lift_ci_low": -0.028043463512210702,
+            "lift_ci_high": 0.016568409692127743,
+            "statistic": -0.5026755748848276,
+            "p_value": 0.615193613123773,
+            "df": 90136.31180744017,
+            "se": 0.5608352825795846
+          },
+          "sd": 195.05108034848905,
+          "p_adjusted": {
+            "benjamini_hochberg": 0.615193613123773,
+            "bonferroni": 1.0,
+            "family_size": 2
+          }
+        }
+      ],
+      "plan": {
+        "baseline": 0.19020134228187918,
+        "baseline_source": "measured in control",
+        "mde_relative": 0.05,
+        "alpha": 0.05,
+        "power": 0.8,
+        "n_control": 44700,
+        "n_treatment": 45489,
+        "elapsed_days": null,
+        "required_control": 27241,
+        "required_treatment": 27241,
+        "progress": 1.6409089240483095,
+        "reached": true,
+        "more_days": null,
+        "more_users_per_group": 0,
+        "achieved_mde_relative": 0.03878281836188848
+      },
+      "sequential": null,
+      "novelty": null,
+      "segments": null,
+      "warnings": [
+        "The log has no usable timestamps (--no-time), so the day-by-day checks (peeking-safe p-value, novelty, duration) were skipped."
+      ],
+      "primary_p": 0.0015542499756143282
+    },
+    "decision": {
+      "verdict": "do_not_ship",
+      "headline": "Do not ship",
+      "reasons": [
+        "Conversion to 'retained_d7': 19.02% in control, 18.20% in treatment (-4.3% relative, 95% interval -6.9% to -1.7%, p = 0.0016).",
+        "The experiment reached its planned size (27,241 users in control for a 5.0% minimum detectable effect), so the ordinary test can be read once, now.",
+        "The treatment is reliably worse (p = 0.0016, below 0.05)."
+      ],
+      "caveats": [
+        "The split is slightly off: 44,700 users in gate_30 and 45,489 in gate_40 (planned 50.0% / 50.0%, chi-square p = 0.0086). That is below the usual alarm level but worth a look at how users were assigned and logged.",
+        "The log has no usable timestamps (--no-time), so the day-by-day checks (peeking-safe p-value, novelty, duration) were skipped."
+      ],
+      "more_days": null
+    },
+    "report": "abkit 0.1.0  A/B test report\nInput: cookie_cats/events.csv (converted from cookie_cats.csv) (233,318 events)\nWindow: the log has no usable timestamps (--no-time)\nGroups: control = gate_30 (44,700 users), treatment = gate_40 (45,489 users)\n\nDECISION: Do not ship\n\n  Why:\n  - Conversion to 'retained_d7': 19.02% in control, 18.20% in treatment (-4.3% relative,\n    95% interval -6.9% to -1.7%, p = 0.0016).\n  - The experiment reached its planned size (27,241 users in control for a 5.0% minimum\n    detectable effect), so the ordinary test can be read once, now.\n  - The treatment is reliably worse (p = 0.0016, below 0.05).\n\n  Caveats:\n  - The split is slightly off: 44,700 users in gate_30 and 45,489 in gate_40 (planned\n    50.0% / 50.0%, chi-square p = 0.0086). That is below the usual alarm level but worth\n    a look at how users were assigned and logged.\n  - The log has no usable timestamps (--no-time), so the day-by-day checks (peeking-safe\n    p-value, novelty, duration) were skipped.\n\nChecks\nCheck                Status   Detail\n-------------------  -------  ------------------------------------------------------------------------\nSample ratio (SRM)   WATCH    44,700 vs 45,489 users; planned 50%/50%; p = 0.0086\nPlanned sample size  REACHED  44,700 of 27,241 users per group for a 5.0% effect; detectable now: 3.9%\n\nMetrics\nMetric                        Role       Control  Treatment  Lift   95% interval    p       p (BH)  Method\n----------------------------  ---------  -------  ---------  -----  --------------  ------  ------  ---------------------\nConversion to 'retained_d7'   primary    19.02%   18.20%     -4.3%  -6.9% to -1.7%  0.0016  -       two-proportion z-test\nConversion to 'retained_d1'   secondary  44.82%   44.23%     -1.3%  -2.8% to +0.1%  0.0744  0.1488  two-proportion z-test\nValue per user from 'rounds'  secondary  49.14    48.85      -0.6%  -2.8% to +1.7%  0.6152  0.6152  Welch's t-test\n\n- Value per user from 'rounds': bootstrap 95% interval for the lift -2.7% to +1.5%\n  (percentile bootstrap (2000 resamples)).\n",
+    "bootstrap_share_gate30_higher": {
+      "conversion:retained_d7": 0.999,
+      "conversion:retained_d1": 0.961
+    },
+    "largest_rounds": [
+      2640,
+      2961,
+      49854
+    ]
+  },
+  "retailrocket": {
+    "rows": 2756101,
+    "bad_rows": 0,
+    "visitors": 1407580,
+    "by_event": {
+      "addtocart": 69332,
+      "transaction": 22457,
+      "view": 2664312
+    },
+    "first": "2015-05-03 03:00:04",
+    "last": "2015-09-18 02:59:47",
+    "load_seconds": 22.170790374977514,
+    "funnel_text": "Step  Event        Users      Of step 1  Of previous  Drop-off  Median time from step 1\n----  -----------  ---------  ---------  -----------  --------  -----------------------\n1     view         1,404,179  100.00%    100.00%      -         -\n2     addtocart    32,934     2.35%      2.35%        97.65%    3.7 min\n3     transaction  9,952      0.71%      30.22%       69.78%    23.5 min",
+    "funnel_24h_text": "Step  Event        Users      Of step 1  Of previous  Drop-off  Median time from step 1\n----  -----------  ---------  ---------  -----------  --------  -----------------------\n1     view         1,404,179  100.00%    100.00%      -         -\n2     addtocart    28,267     2.01%      2.01%        97.99%    2.5 min\n3     transaction  7,924      0.56%      28.03%       71.97%    14.2 min",
+    "funnel": [
+      {
+        "step": 1,
+        "event": "view",
+        "users": 1404179,
+        "share_of_first": 1.0,
+        "share_of_previous": 1.0,
+        "drop_off": 0.0,
+        "median_seconds_from_first": null
+      },
+      {
+        "step": 2,
+        "event": "addtocart",
+        "users": 32934,
+        "share_of_first": 0.0234542747042934,
+        "share_of_previous": 0.0234542747042934,
+        "drop_off": 0.9765457252957066,
+        "median_seconds_from_first": 219.5
+      },
+      {
+        "step": 3,
+        "event": "transaction",
+        "users": 9952,
+        "share_of_first": 0.007087415493323857,
+        "share_of_previous": 0.3021801178113803,
+        "drop_off": 0.6978198821886197,
+        "median_seconds_from_first": 1411.0
+      }
+    ],
+    "funnel_24h": [
+      {
+        "step": 1,
+        "event": "view",
+        "users": 1404179,
+        "share_of_first": 1.0,
+        "share_of_previous": 1.0,
+        "drop_off": 0.0,
+        "median_seconds_from_first": null
+      },
+      {
+        "step": 2,
+        "event": "addtocart",
+        "users": 28267,
+        "share_of_first": 0.020130624371963973,
+        "share_of_previous": 0.020130624371963973,
+        "drop_off": 0.979869375628036,
+        "median_seconds_from_first": 148.0
+      },
+      {
+        "step": 3,
+        "event": "transaction",
+        "users": 7924,
+        "share_of_first": 0.0056431551817823795,
+        "share_of_previous": 0.2803268829377012,
+        "drop_off": 0.7196731170622988,
+        "median_seconds_from_first": 849.5
+      }
+    ],
+    "weekly_text": "Cohort       Users      Week 0  Week 1  Week 2  Week 3  Week 4  Week 5  Week 6  Week 7  Week 8\n-----------  ---------  ------  ------  ------  ------  ------  ------  ------  ------  ------\n2015-04-27   7,865      100.0%  9.5%    4.1%    3.0%    2.1%    1.9%    1.6%    1.5%    1.2%\n2015-05-04   71,389     100.0%  4.8%    2.8%    2.1%    1.6%    1.3%    1.3%    1.1%    1.0%\n2015-05-11   76,662     100.0%  4.3%    2.1%    1.7%    1.2%    1.1%    1.0%    0.8%    0.9%\n2015-05-18   78,427     100.0%  3.5%    1.9%    1.3%    1.1%    1.0%    0.8%    0.8%    0.8%\n2015-05-25   73,231     100.0%  3.4%    1.6%    1.2%    1.0%    0.9%    0.9%    0.8%    0.8%\n2015-06-01   72,714     100.0%  3.4%    1.8%    1.3%    1.0%    0.9%    0.9%    0.8%    0.7%\n2015-06-08   66,586     100.0%  3.4%    1.7%    1.2%    1.1%    0.8%    0.8%    0.6%    0.6%\n2015-06-15   69,757     100.0%  3.3%    1.6%    1.3%    1.0%    0.9%    0.7%    0.7%    0.6%\n2015-06-22   68,400     100.0%  3.4%    1.7%    1.2%    1.0%    0.8%    0.7%    0.6%    0.6%\n2015-06-29   68,147     100.0%  3.4%    1.7%    1.3%    0.9%    0.8%    0.7%    0.6%    0.5%\n2015-07-06   83,944     100.0%  2.8%    1.5%    0.9%    0.7%    0.6%    0.5%    0.5%    0.4%\n2015-07-13   80,563     100.0%  3.0%    1.3%    0.9%    0.7%    0.6%    0.6%    0.5%    0.5%\n2015-07-20   88,261     100.0%  3.2%    1.2%    0.9%    0.7%    0.6%    0.5%    0.6%    0.3%\n2015-07-27   73,190     100.0%  2.6%    1.2%    1.0%    0.8%    0.7%    0.6%    0.3%\n2015-08-03   67,081     100.0%  2.7%    1.3%    0.9%    0.8%    0.8%    0.4%\n2015-08-10   64,291     100.0%  3.0%    1.4%    0.8%    0.9%    0.4%\n2015-08-17   65,264     100.0%  3.0%    1.4%    1.1%    0.5%\n2015-08-24   65,333     100.0%  2.8%    1.4%    0.6%\n2015-08-31   62,329     100.0%  3.1%    0.9%\n2015-09-07   71,205     100.0%  2.2%\n2015-09-14   32,941     100.0%\nAll cohorts  1,407,580  100.0%  3.3%    1.6%    1.2%    0.9%    0.8%    0.7%    0.7%    0.6%",
+    "weekly_average": [
+      1.0,
+      0.032561276087758315,
+      0.015950174692389487,
+      0.011620289983522748,
+      0.009485682598326887,
+      0.00817553768185371,
+      0.007324484308704599,
+      0.006649740179096673,
+      0.0062299518955875955
+    ],
+    "daily_average": [
+      1.0,
+      0.027599516633494456,
+      0.012382151609301596,
+      0.008929984821819333,
+      0.007196284950368582,
+      0.006140521256853618,
+      0.005799226232802427,
+      0.005607223223482845
+    ],
+    "active_text": "Average DAU 11,867, WAU 79,005, MAU 304,648; stickiness (DAU/MAU) 3.9% over days with a full 28-day window.\n\nDay         DAU     WAU (7 d)  MAU (28 d)  DAU/MAU\n----------  ------  ---------  ----------  -------\n2015-09-12  9,944   79,654     286,102     3.5%\n2015-09-13  10,768  81,028     287,442     3.7%\n2015-09-14  13,389  82,067     288,057     4.6%\n2015-09-15  12,687  81,945     287,982     4.4%\n2015-09-16  6,824   76,257     283,171     2.4%\n2015-09-17  6,270   69,052     278,582     2.3%\n2015-09-18  1,016   57,878     269,694     0.4%",
+    "active": {
+      "mau_days": 28,
+      "avg_dau": 11867.15107913669,
+      "avg_wau": 79005.3007518797,
+      "avg_mau": 304648.25,
+      "stickiness": 0.03883811162779011,
+      "full_window_from": 16585
+    },
+    "tree_text": "Total 'transaction' events: 22,457\n  |--   Active users: 1,407,580\n  |-- x Share who did 'transaction': 0.83%\n  `-- x 'transaction' events per converting user: 1.92\n\nChange between the two halves of the range:\nFactor                                    First half  Second half  Change  Share of the move\n----------------------------------------  ----------  -----------  ------  -----------------\nActive users                              712,466     729,247      +2.4%   -48%\nShare who did 'transaction'               0.86%       0.78%        -9.7%   211%\n'transaction' events per converting user  1.869       1.927        +3.1%   -63%"
+  },
+  "ucb": {
+    "rows": [
+      [
+        "A",
+        825,
+        0.6206060606060606,
+        108,
+        0.8240740740740741
+      ],
+      [
+        "B",
+        560,
+        0.6303571428571428,
+        25,
+        0.68
+      ],
+      [
+        "C",
+        325,
+        0.36923076923076925,
+        593,
+        0.3406408094435076
+      ],
+      [
+        "D",
+        417,
+        0.33093525179856115,
+        375,
+        0.34933333333333333
+      ],
+      [
+        "E",
+        191,
+        0.2774869109947644,
+        393,
+        0.23918575063613232
+      ],
+      [
+        "F",
+        373,
+        0.058981233243967826,
+        341,
+        0.07038123167155426
+      ]
+    ],
+    "men": [
+      1198,
+      2691
+    ],
+    "women": [
+      557,
+      1835
+    ],
+    "overall_p": 7.813600388994619e-22,
+    "simpson": {
+      "pooled_diff": -0.14164542824654186,
+      "stratified_diff": 0.042636797771302914,
+      "segments_up": 4,
+      "segments_down": 2,
+      "reversal": false,
+      "mix_shift": true,
+      "max_share_gap": 0.2477218946594613
+    }
+  }
+}

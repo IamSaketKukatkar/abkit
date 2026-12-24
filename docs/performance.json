@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "date": "2026-12-24",
+    "machine": "Apple M5, Darwin 25.6.0, 10 cores",
+    "python": "3.12.16",
+    "sqlite": "3.55.0"
+  },
+  "retailrocket": {
+    "rows": 2756101,
+    "seconds": {
+      "funnel": 1.572014958015643,
+      "funnel_24h": 1.5087226249743253,
+      "retention_weekly": 7.598378458060324,
+      "retention_daily": 8.41063466691412,
+      "active_users": 10.474395292112604,
+      "metric_tree": 3.977631332934834
+    },
+    "load_seconds": 22.848254458978772,
+    "about": "Real data, see docs/REAL_DATA.md for the source and licence. Funnel: view, addtocart, transaction."
+  },
+  "synthetic": {
+    "rows": 9928407,
+    "seconds": {
+      "funnel": 3.284823250025511,
+      "funnel_24h": 2.6774824580643326,
+      "retention_weekly": 9.388763667084277,
+      "retention_daily": 14.706747166928835,
+      "active_users": 31.483663792023435,
+      "metric_tree": 3.2326122919330373
+    },
+    "analyze_seconds": 66.81596283300314,
+    "analyze_verdict": "Ship",
+    "load_seconds": 48.303370208945125,
+    "generate_seconds": 39.36017979204189,
+    "csv_bytes": 534371452,
+    "about": "Synthetic, from `abkit simulate --users 1000000 --days 28 --lift 0.03 --seed 11` (534 MB of CSV). Funnel: page_view, add_to_cart, purchase."
+  }
+}

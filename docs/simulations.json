@@ -1,0 +1,172 @@
+{
+  "peeking": [
+    {
+      "days": 7,
+      "looks": 7,
+      "sims": 10000,
+      "users_per_group": 7000,
+      "fixed_horizon_fpr": 0.0484,
+      "naive_peeking_fpr": 0.1601,
+      "msprt_fpr_fixed_tau": 0.0005,
+      "msprt_fpr_as_used": 0.0003
+    },
+    {
+      "days": 14,
+      "looks": 14,
+      "sims": 10000,
+      "users_per_group": 14000,
+      "fixed_horizon_fpr": 0.0512,
+      "naive_peeking_fpr": 0.217,
+      "msprt_fpr_fixed_tau": 0.0034,
+      "msprt_fpr_as_used": 0.0034
+    },
+    {
+      "days": 28,
+      "looks": 28,
+      "sims": 10000,
+      "users_per_group": 28000,
+      "fixed_horizon_fpr": 0.0539,
+      "naive_peeking_fpr": 0.2762,
+      "msprt_fpr_fixed_tau": 0.0081,
+      "msprt_fpr_as_used": 0.0086
+    }
+  ],
+  "power": [
+    {
+      "baseline": 0.1,
+      "relative_lift": 0.05,
+      "target_power": 0.8,
+      "users_per_group": 57764,
+      "calculator_power": 0.8000101155079744,
+      "calculator_power_at_exact_n": 0.8000033263187207,
+      "measured_power": 0.79975,
+      "msprt_power_14_daily_looks": 0.4835,
+      "msprt_mean_stop_day": 9.1282316442606,
+      "sims": 4000
+    },
+    {
+      "baseline": 0.1,
+      "relative_lift": 0.1,
+      "target_power": 0.9,
+      "users_per_group": 19754,
+      "calculator_power": 0.9001062964285452,
+      "calculator_power_at_exact_n": 0.900005508102589,
+      "measured_power": 0.903,
+      "msprt_power_14_daily_looks": 0.6435,
+      "msprt_mean_stop_day": 8.391608391608392,
+      "sims": 4000
+    },
+    {
+      "baseline": 0.03,
+      "relative_lift": 0.1,
+      "target_power": 0.8,
+      "users_per_group": 53214,
+      "calculator_power": 0.8000282192305967,
+      "calculator_power_at_exact_n": 0.8000061100810335,
+      "measured_power": 0.8065,
+      "msprt_power_14_daily_looks": 0.4975,
+      "msprt_mean_stop_day": 8.93819095477387,
+      "sims": 4000
+    },
+    {
+      "baseline": 0.3,
+      "relative_lift": 0.03,
+      "target_power": 0.5,
+      "users_per_group": 20090,
+      "calculator_power": 0.5000931580225204,
+      "calculator_power_at_exact_n": 0.5000542501866149,
+      "measured_power": 0.49075,
+      "msprt_power_14_daily_looks": 0.16625,
+      "msprt_mean_stop_day": 9.781954887218046,
+      "sims": 4000
+    }
+  ],
+  "cuped": [
+    {
+      "correlation": 0.3,
+      "theory_reduction": 0.09,
+      "mean_measured_reduction": 0.09042891341431154,
+      "estimator_variance_reduction": 0.12091109003640399,
+      "aa_fpr_plain": 0.05,
+      "aa_fpr_cuped": 0.0455,
+      "power_plain": 0.5925,
+      "power_cuped": 0.636,
+      "users_per_group": 1000,
+      "sims": 2000
+    },
+    {
+      "correlation": 0.5,
+      "theory_reduction": 0.25,
+      "mean_measured_reduction": 0.24978393636246257,
+      "estimator_variance_reduction": 0.2430134073606598,
+      "aa_fpr_plain": 0.0465,
+      "aa_fpr_cuped": 0.0465,
+      "power_plain": 0.5945,
+      "power_cuped": 0.722,
+      "users_per_group": 1000,
+      "sims": 2000
+    },
+    {
+      "correlation": 0.7,
+      "theory_reduction": 0.48999999999999994,
+      "mean_measured_reduction": 0.4900923662363501,
+      "estimator_variance_reduction": 0.504060588692341,
+      "aa_fpr_plain": 0.0535,
+      "aa_fpr_cuped": 0.0485,
+      "power_plain": 0.603,
+      "power_cuped": 0.877,
+      "users_per_group": 1000,
+      "sims": 2000
+    },
+    {
+      "correlation": 0.9,
+      "theory_reduction": 0.81,
+      "mean_measured_reduction": 0.8100698294743849,
+      "estimator_variance_reduction": 0.8113072110787326,
+      "aa_fpr_plain": 0.0525,
+      "aa_fpr_cuped": 0.048,
+      "power_plain": 0.589,
+      "power_cuped": 0.9995,
+      "users_per_group": 1000,
+      "sims": 2000
+    }
+  ],
+  "ratio": {
+    "users_per_group": 1500,
+    "sims": 2000,
+    "naive_fpr": 0.1195,
+    "delta_fpr": 0.054
+  },
+  "multiple": {
+    "metrics": 20,
+    "sims": 5000,
+    "any_false_win_uncorrected": 0.6528,
+    "any_false_win_bonferroni": 0.0552,
+    "any_false_win_benjamini_hochberg": 0.057,
+    "theory_uncorrected": 0.6415140775914581
+  },
+  "skewed": {
+    "users_per_group": 2000,
+    "sims": 2000,
+    "welch_fpr": 0.042,
+    "bootstrap_sims": 500,
+    "bootstrap_interval_misses_zero": 0.038
+  },
+  "srm": {
+    "users": 1000000,
+    "sims": 20000,
+    "threshold": 0.0005,
+    "false_alarm_rate": 0.0006,
+    "false_alarm_rate_if_threshold_were_0.05": 0.04775,
+    "detection_rate_1pct_loss": 0.94035
+  },
+  "meta": {
+    "date": "2026-12-24",
+    "machine": "Darwin arm64",
+    "python": "3.12.16",
+    "seconds": 152.24504429101944,
+    "seed": 2026,
+    "quick": false,
+    "note": "synthetic data, seeded"
+  }
+}
