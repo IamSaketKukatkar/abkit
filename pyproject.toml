@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abkit"
+version = "0.1.0"
+description = "A/B test analysis and product metrics from a raw event log, with guardrails against the classic mistakes. Statistics written from scratch and checked against SciPy and statsmodels."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{ name = "Saket Kukatkar" }]
+keywords = ["ab-testing", "experimentation", "product-analytics", "statistics", "sql"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+abkit = "abkit.cli:main"
+
+[tool.setuptools]
+packages = ["abkit"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+# The formatter wraps code at 100 columns; long sentences inside strings
+# (report text, SQL, HTML) are left on one line because they read better.
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
