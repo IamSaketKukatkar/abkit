@@ -257,3 +257,11 @@ def test_module_entry_point():
         timeout=60,
     )
     assert out.returncode == 0 and "OK" in out.stdout
+
+
+def test_analyze_refuses_an_event_name_that_is_not_in_the_log(capsys, sim_log):
+    """A typo used to read as a 0% metric and a 'keep running' verdict."""
+    assert cli.main(["analyze", str(sim_log), "--conversion", "purchse"]) == 2
+    err = capsys.readouterr().err
+    assert "no event named 'purchse'" in err
+    assert "purchase" in err

@@ -208,10 +208,35 @@ def _window(conn, args) -> tuple[int, int]:
 # --------------------------------------------------------------------------
 
 
+def _check_event_names(conn, args) -> None:
+    """A misspelt event name would silently read as a 0% metric; refuse it instead."""
+    wanted = list(args.conversion or []) + list(args.revenue or []) + list(args.count or [])
+    for num, den in args.ratio or []:
+        wanted += [num, den]
+    wanted += [name for name, _ in args.guardrail or []]
+    missing = sorted(
+        {
+            name
+            for name in wanted
+            if conn.execute("SELECT 1 FROM events WHERE event = ? LIMIT 1", (name,)).fetchone()
+            is None
+        }
+    )
+    if missing:
+        known = [
+            row[0]
+            for row in conn.execute("SELECT DISTINCT event FROM events ORDER BY event LIMIT 21")
+        ]
+        shown = ", ".join(known[:20]) + (", ..." if len(known) > 20 else "")
+        names = ", ".join(repr(m) for m in missing)
+        raise InputError(f"no event named {names} in the log; events found: {shown}")
+
+
 def cmd_analyze(args) -> int:
     if not (args.conversion or args.revenue or args.count or args.ratio):
         raise InputError("name at least one metric: --conversion, --revenue, --count or --ratio")
     conn, info = _open(args)
+    _check_event_names(conn, args)
     cfg = experiment.Config(
         conversions=args.conversion,
         revenues=args.revenue,
