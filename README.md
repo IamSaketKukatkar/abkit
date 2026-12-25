@@ -407,7 +407,7 @@ ruff check . && ruff format --check .
 pytest -q
 ```
 
-199 tests, about 15 seconds, no network access. CI runs them on Linux, macOS and Windows with Python 3.11, 3.12 and 3.13, plus `pip-audit` and `bandit` in a separate job.
+199 tests, about 15 seconds, no network access. CI runs them on Linux and Windows with Python 3.11, 3.12 and 3.13, plus `pip-audit` and `bandit` in a separate job.
 
 To reproduce the published numbers:
 
